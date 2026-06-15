@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profissões do Futuro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main class="container">
+        <h3 class="display-6 text-light text-center pt-4">Profissões do Futuro</h3>
+
+        <section class="my-3 col-md-12">
+            <label for="profissao" class="form-label text-light">Profissões</label>
+            <select name="profissao" id="profissao" class="form-select">
+                <option value="0" disabled selected>Selecione a Profissão</option>
+                <option value="25">Engenheiro de Ética em IA</option>
+                <option value="20">Designer de Experiências Imersivas</option>
+                <option value="30">Terapeuta Digital</option>
+                <option value="25">Consultor de Transição Verde</option>
+                <option value="20">Especialista em Requalificação Profissional</option>
+                <option value="15">Curador de Dados e Conteúdo de IA</option>
+                <option value="20">Analista de Carbono e Sustentabilidade</option>
+                <option value="15">Arquiteto de Ambientes Virtuais</option>
+                <option value="25">Engenheiro de Biotecnologia Verde</option>
+                <option value="40">Especialista em Cibersegurança Quântica</option>
+            </select>
+        </section>
+
+        <section class="text-light">
+            <section class="my-3 col-md-12">
+                <label for="impacto" class="form-label">Impacto social</label>
+                <input type="text" id="impacto" name="impacto" class="form-control impacto" required
+                    placeholder="Ex: digite" min="0" max="100">
+            </section>
+
+            <section class="my-3 col-md-12">
+                <label for="automocao" class="form-label">Nível de automoção</label>
+                <input type="text" id="automocao" name="automocao" class="form-control automocao" required
+                    placeholder="Ex: digite" min="0" max="100">
+            </section>
+
+            <section class="my-3 col-md-12">
+                <label for="demanda" class="form-label">Demanda estimada</label>
+                <input type="text" id="demanda" name="nota3" class="form-control demanda" required
+                    placeholder="Ex: digite" min="0" max="100">
+            </section>
+        </section>
+
+
+        <h3 class="display-6 mb-4"></h3>
+        <div class="table-responsive">
+            <table class="table text-center">
+                <thead class="table">
+                    <tr>
+                        <th>Profissão</th>
+                        <th>Impacto social</th>
+                        <th>Nível de automoção</th>
+                        <th>Demanda Estimada</th>
+                        <th>Relevância</th>
+                    </tr>
+                </thead>
+
+        </div>
+        </div>
+        <tbody id="resumoProfissoes"></tbody>
+        <tfoot>
+            <tr>
+                <td colspan="8">Dados atualizados em: <span id="data"></span> </td>
+            </tr>
+        </tfoot>
+
+        </table>
+        </div>
+
+        <div class="text-center">
+            <button class="btn btn-cadastrar text-light m-5">
+                Gravar Profissão
+            </button>
+        </div>
+
+        <div class="container py-3">
+            <div class="card-profissional mx-auto bg-white p-3 shadow rounded">
+
+                <div class="row align-items-start mb-3">
+                    <div class="col-3 rounded-2">
+                        <img src="./images/image-2.png" class="foto" alt="foto">
+                    </div>
+
+                    <div class="col-9">
+                        <label>Nome</label>
+                        <div class="campo">Leo</div>
+                    </div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-4">Cargo</div>
+                    <div class="col-8">
+                        <div class="campo">Web Design</div>
+                    </div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-4">Formação</div>
+                    <div class="col-8">
+                        <div class="campo">Design Visual</div>
+                    </div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-4">Atuação</div>
+                    <div class="col-8">
+                        <div class="campo">Sites e Blogs</div>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-4">Localização</div>
+                    <div class="col-8">
+                        <div class="campo">SP - São Paulo</div>
+                    </div>
+                </div>
+
+                <div class="mb-2">
+                    <span class="titulo">Biografia</span>
+                </div>
+
+                <div class="bio mb-4">
+                    Leo é um web designer especialista em UI/UX.
+                    Ele cria sites modernos, responsivos e minimalistas
+                    usando Figma e WordPress, unindo estética e
+                    funcionalidade para conectar marcas e pessoas.
+                </div>
+
+                <div class="mb-2">
+                    <strong>link:</strong>
+                    <span class="ms-3">www.com.br/leoweb.design</span>
+                </div>
+
+                <div class="mb-2">
+                    <strong>e-mail:</strong>
+                    <span class="ms-2">leodias@gmail.com</span>
+                </div>
+
+                <div class="row align-items-center mt-3">
+                    <div class="col-4">
+                        <strong>valor p/hora</strong>
+                    </div>
+
+                    <div class="col-8">
+                        <div class="campo">R$ 300,00</div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <button class="btn btn-contato">
+                        Contato
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+body {
+    background: #00384d
+}
+
+.btn-cadastrar {
+    background-color: #8fb2df;
+    
+}
+
+.card-profissional {
+    max-width: 500px;
+    background: #ececec;
+    border-radius: 15px;
+}
+
+.campo {
+    border: 1px solid #777;
+    border-radius: 20px;
+    background: #f3eded;
+    padding: 2px 10px;
+    display: inline-block;
+    min-width: 150px;
+}
+
+.titulo {
+    background: #8fb2df;
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+.bio {
+    border: 1px solid #777;
+    border-radius: 10px;
+    padding: 10px;
+    background: #f3eded;
+    font-size: 14px;
+}
+
+.btn-contato {
+    background: #8fb2df;
+    border: none;
+    width: 120px;
+}
+
+.foto {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.table {
+    background: #8fb2df;
+}
